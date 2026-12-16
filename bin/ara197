@@ -1,0 +1,5 @@
+#!/bin/sh
+# Lançador do ARA 197 — Node 22+ com type stripping, zero dependências.
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+exec node "$ROOT/src/main.ts" "$@"
